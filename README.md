@@ -7,22 +7,24 @@ add-on.*
 
 A Blender add-on that generates modular spiral ramps and stairs for games.
 
+I programmed the original tool in MAXScript, for 3ds Max. This is the Blender version, in Python.
+
 You set the rings, the climb and the piece sizes. It builds a small set of reusable
 pieces, assembles the full spiral from them as a preview, and exports each piece with its
 LODs, UVs, edge mask and collision.
 
 ## Where it comes from
 
-This is a Python version of a 3ds Max tool I made and used to generate levels for
+**The original:** I programmed it in MAXScript and used it to generate levels for
 Assassin's Creed Valhalla.
 
 - [Video of the original tool](https://vimeo.com/1249960345)
 - [Animus Anomalies on ArtStation](https://www.artstation.com/artwork/18BZbo), the work it was
   made for
 
-The original was written in MAXScript and needed a prepared scene. This version is new code,
-written from scratch with AI help, and builds everything from its settings. The
-add-on contains no Ubisoft code or assets, and it isn't affiliated with Ubisoft.
+**This version:** the same idea for Blender, rewritten from scratch in Python with AI help. The
+original needed a prepared scene; this one builds everything from its settings. The add-on
+contains no Ubisoft code or assets, and it isn't affiliated with Ubisoft.
 
 ## Why modular
 
