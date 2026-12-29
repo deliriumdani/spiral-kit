@@ -21,6 +21,8 @@ Assassin's Creed Valhalla.
 - [Video of the original tool](https://vimeo.com/1249960345)
 - [Animus Anomalies on ArtStation](https://www.artstation.com/artwork/18BZbo), the work it was
   made for
+- [Shader Mesh Prep](https://github.com/deliriumdani/shader-mesh-prep), the Blender version of
+  another MAXScript tool I programmed for the same work. It prepares pieces for shader effects.
 
 **This version:** the same idea for Blender, rewritten from scratch in Python with AI help. The
 original needed a prepared scene; this one builds everything from its settings. The add-on
